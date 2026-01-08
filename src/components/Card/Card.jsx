@@ -40,12 +40,12 @@ function CompactedCard({ param, layoutId, expand }) {
   const Png = param.png;
   return (
     <motion.div
-      className="compact-card"
       onClick={expand}
       style={{
         background: param.color.backGround,
         boxShadow: param.color.boxShadow,
       }}
+      className="compact-card"
       layoutId={layoutId} // layoutId is one of the most powerful features of Framer Motion.
       // It enables shared layout animations — smooth transitions between two different components as if they were the same element.
     >

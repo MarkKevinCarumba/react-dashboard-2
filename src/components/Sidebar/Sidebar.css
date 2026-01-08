@@ -7,6 +7,11 @@
 }
 
 /* logo */
+.bars {
+  display: none;
+}
+
+/* logo */
 .logo {
   display: flex;
   justify-content: center;
@@ -65,4 +70,55 @@
   height: 100%;
   background-color: var(--pink);
   margin-right: calc(1rem - 8px); /* to make the space become 2rem*/
+}
+
+/* Tablets */
+
+@media (max-width: 1200px) {
+  .menu-item > span {
+    display: none;
+  }
+
+  .logo {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .side-bar {
+    position: fixed;
+    z-index: 9;
+    background-color: #ffe0e0;
+    width: 55%;
+    padding-right: 1rem;
+    height: 100%;
+  }
+
+  .menu-item > span {
+    display: block;
+  }
+
+  .logo {
+    display: flex;
+  }
+
+  .menu .menu-item:last-child {
+    position: relative;
+    margin-top: 6rem;
+  }
+
+  .bars {
+    display: flex;
+    position: fixed;
+    top: 2rem;
+    left: 60%;
+    background: #ffe0e0;
+    padding: 10px;
+    border-radius: 10px;
+    z-index: 9;
+  }
+
+  .close {
+    left: -60%;
+  }
 }

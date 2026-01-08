@@ -7,3 +7,19 @@
   /* position: relative; */
   width: 100%;
 }
+
+@media (max-width: 1200px) {
+  .cards {
+    flex-direction: column;
+  }
+
+  .parent-container {
+    height: 9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cards {
+    width: 90%;
+  }
+}
