@@ -3,3 +3,16 @@
   flex-direction: column;
   justify-content: space-evenly;
 }
+
+@media (max-width: 1200px) {
+  .main-dash {
+    justify-content: flex-start;
+    margin-top: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-dash {
+    align-items: center;
+  }
+}
